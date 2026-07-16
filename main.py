@@ -8,6 +8,7 @@ from pesanan import proses_pesanan
 # DATA MENTAH (KUMPULAN G)
 # ==========================
 
+# String
 data_mentah = " b019:aLgOrItMa pEmUlA:40.00:15 , b020:sAiNs kOgNiTif:66.90:4 , b021:vIrTuAl rEaLiTy:70.00:0 "
 
 
@@ -82,6 +83,7 @@ print("\n==============================")
 print("   KEADAAN AKHIR INVENTORI")
 print("==============================")
 
+# For loop
 for id_buku, data in inventori.items():
     tajuk, harga, stok = data
 

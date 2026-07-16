@@ -15,11 +15,13 @@ def bersihkan_data(data_mentah):
 
     senarai_data_buku = []
 
+# For loop
     for item in senarai_buku:
         item = item.strip()
 
         bahagian = item.split(":")
 
+# Comparison Operator
         if len(bahagian) != 4:
             print(f"Ralat format data: {item}")
             continue

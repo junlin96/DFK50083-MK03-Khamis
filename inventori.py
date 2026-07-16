@@ -11,6 +11,7 @@ def bina_inventori(senarai_data_buku):
 
     inventori = {}
 
+# For loop
     for data in senarai_data_buku:
         id_buku = data[0]
         tajuk = data[1]
@@ -37,9 +38,11 @@ def kemaskini_stok(inventori, id_buku, jumlah_tambahan):
 
     id_buku = id_buku.upper()
 
+# If-else & Membership Operator
     if id_buku in inventori:
         tajuk, harga, stok = inventori[id_buku]
 
+# Arithmetic Operator
         stok_baru = stok + jumlah_tambahan
 
         inventori[id_buku] = (

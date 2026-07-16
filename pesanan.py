@@ -16,8 +16,10 @@ def proses_pesanan(inventori, pesanan_pelanggan):
     jumlah_bil = 0.0
     buku_gagal_dibeli = []
 
+# For loop & Membership Operator
     for id_buku in pesanan_pelanggan:
 
+# If-else
         if id_buku not in inventori:
             print(f"Ralat: Buku {id_buku} tidak wujud!")
             buku_gagal_dibeli.append(id_buku)
@@ -25,8 +27,10 @@ def proses_pesanan(inventori, pesanan_pelanggan):
 
         tajuk, harga, stok = inventori[id_buku]
 
+# If-else & Comparison Operator
         if stok > 0:
 
+# Arithmetic Operator
             jumlah_bil += harga
 
             inventori[id_buku] = (
